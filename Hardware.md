@@ -28,6 +28,8 @@ Since these projects are involve some **soldering** I highly recommend to buy a 
 
 First version of the PCB has connectors for 1.3" _(SSD1306/SH1106)_ OLED screen and BME280 sensor and all the necessary parts with **USB Type-C connector** along with hardware version identification built-in! The PCB has 48x48mm dimensions and an USB connection for power.
 
+# PCBs can be ordered from [PCBWay here](https://www.pcbway.com/project/shareproject/Eve_Weather_Apple_HomeKit_Temperature_Humidity_Pressure_Sensor_USB_Type_C.html)!
+
 [ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
 [Bosch BME280 I2C bus sensor](http://s.click.aliexpress.com/e/uTY0Z6C)<br/>
 [1.3” SSD1306 OLED display](https://s.click.aliexpress.com/e/_d7Bj0V3)<br/>
@@ -38,8 +40,6 @@ First version of the PCB has connectors for 1.3" _(SSD1306/SH1106)_ OLED screen 
 [USB Type-C](https://s.click.aliexpress.com/e/_A0JKIa)<br/>
 [2.54mm 90 degree female header](http://s.click.aliexpress.com/e/_s4xNOs)<br/>
 [2.54mm header (optional)](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
-
-## PCBs can be ordered from [PCBWay here](https://www.pcbway.com/project/shareproject/Eve_Weather_Apple_HomeKit_Temperature_Humidity_Pressure_Sensor_USB_Type_C.html)!
 
 
 
