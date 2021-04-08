@@ -23,7 +23,7 @@ Default  HomeKit code is `668-50-878`.
 Also You can scan this HomeKit QR code:
 
 <br/>
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/weather_vvqrcode.png" width="250"> <br/>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-New-Eve-Weather/raw/main/images/new_weather_qrcode.png" width="250"> <br/>
 
 <br/>
 
@@ -34,8 +34,6 @@ _**Note:** If pairing fails, you can unpower your device, repower it, and start 
 
 I've added  _HomeKit Characteristic_ for detecting general fault. <br/> If the BME280 doesn't work properly, HomeKit will nofify you about this problem!</br></br>
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/XS_fault.png" width="350"/> </br></br>
-
 # Barometric Pressure calibration
 The sensor works the same as an original [Elgato EVE Degree](https://www.evehome.com/en/eve-degree).</br>
 
@@ -45,7 +43,7 @@ After successful pairing, find the Sensor, and click the `Gear icon` at the uppe
 
 Other thing to mention is sadly **HomeKit NOT supports barometric pressure at the moment**, so you'll need 3rd party HomeKit apps (eg.: EVE) for reading these values!</br></br>
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/eve.gif" width="350"/> </br></br>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-New-Eve-Weather/raw/main/images/weather_elevation.PNG" width="350"/> </br></br>
 
 # OLED Screen Support
 
@@ -53,7 +51,8 @@ The sensor can be setup with an SSD1306 OLED screen that using `i2c bus` connect
 `Temperature Display Units` can be changed between Celsius/Fahrenheit within Eve app. <br/> 
  <br/> 
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/ElgatoEveDegree.PNG" width="350"/> </br></br>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-New-Eve-Weather/raw/main/images/IMG_8779.PNG" width="350"/>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-New-Eve-Weather/raw/main/images/IMG_8778.PNG" width="350"/> </br></br>
 
 # Reset
 
