@@ -39,7 +39,7 @@ First version of the PCB has connectors for 1.3" _(SSD1306/SH1106)_ OLED screen 
 [2.54mm 90 degree female header](http://s.click.aliexpress.com/e/_s4xNOs)<br/>
 [2.54mm header (optional)](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
 
-## PCBs can be ordered from [PCBWay here](https://www.pcbway.com/project/shareproject/Apple_HomeKit_Weather_Station_Temperature_ffSensor_Eve_Degree_Bosch_BME280.html)!
+## PCBs can be ordered from [PCBWay here](https://www.pcbway.com/project/shareproject/Eve_Weather_Apple_HomeKit_Temperature_Humidity_Pressure_Sensor_USB_Type_C.html)!
 
 
 
