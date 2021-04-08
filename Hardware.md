@@ -1,0 +1,73 @@
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)<br/><br/>
+
+
+## ❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=354368) using this link! 10pcs for 2$ only** ❗️❗️❗️
+
+## Tools
+
+Since these projects are involve some **soldering** I highly recommend to buy a soldering iron before starting assemble it! Personally I'm using a [10$ one](https://s.click.aliexpress.com/e/_dYdgx8W) from Aliexpress, but since I have to solder SMD parts for the PCBs I've ordered a Soldering station like in the picture 😄 
+[Soldering Iron](https://s.click.aliexpress.com/e/_dYdgx8W)<br/>
+[Soldering Station 1](https://s.click.aliexpress.com/e/_dXBqt1n)<br/>
+[Soldering Station 2](https://s.click.aliexpress.com/e/_dVWOGmN)<br/>
+[Hot Air Soldering Gun](https://s.click.aliexpress.com/e/_dSfhnwg)<br/>
+
+![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/H4c054335da7d4a5a8981a0c703e1d062l.jpg_350x350.jpg)
+
+## PCB v1.0.0
+
+First version of the PCB has connectors for 1.3" _(SSD1306/SH1106)_ OLED screen and BME280 sensor and all the necessary parts with **USB Type-C connector** along with hardware version identification built-in! The PCB has 48x48mm dimensions and an USB connection for power.
+
+[ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
+[Bosch BME280 I2C bus sensor](http://s.click.aliexpress.com/e/uTY0Z6C)<br/>
+[1.3” SSD1306 OLED display](https://s.click.aliexpress.com/e/_d7Bj0V3)<br/>
+[SMD 0805 resistors (10K, 5.1K)](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
+[SMD 0805 capacitors (10uF, 100nF)](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
+[AMS1117-3.3](http://s.click.aliexpress.com/e/25h0rqkC)<br/>
+[4.5x4.5 button](http://s.click.aliexpress.com/e/_sf0SIO)<br/>
+[USB Type-C](https://s.click.aliexpress.com/e/_A0JKIa)<br/>
+[2.54mm 90 degree female header](http://s.click.aliexpress.com/e/_s4xNOs)<br/>
+[2.54mm header (optional)](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
+
+## PCBs can be ordered from [PCBWay here](https://www.pcbway.com/project/shareproject/Apple_HomeKit_Weather_Station_Temperature_Sensor_Eve_Degree_Bosch_BME280.html)!
+
+
+
+
+|  Prefix |     Value     |    Package    |
+|  -------------  |  -------------  |  -------------  |
+|  R1  |  10K Ω   |  SMD 0805   |
+|  R2   |  10K Ω   |  SMD 0805   |
+|  R3   |  5.1K Ω   |  SMD 0805   |
+|  R4   |  5.1K Ω   |  SMD 0805   |
+|  R5   |  10K Ω   |  SMD 0805   |
+|  R6   |  200K Ω   |  SMD 0805   |
+|  C1   | 100nF   |  SMD 0805   |
+|  C2   |  10uF   |  SMD 0805   |
+|  C3   |  10uF   |  SMD 0805   |
+|  C4   |  100nF   |  SMD 0805   |
+|  U1   |  AMS1117-3.3   |  SOT223   |
+|  -   |  SSD1306 OLED   |  1.3" I2C bus 128x64px  |
+|  Reset   |  90 degree Tactile Button   |  4.5x4.5x7mm |
+|  Serial   |  2.54mm 4P header   | (optional)   |
+|  USB   |  USB Type-C 6P female connector  |  |
+|  -   |  BME280 connector  | 90 degree 4P 2.54mm header   |
+
+------
+
+## ‼️The PCB designed for OLED screens with VCC-GND-SCL-SDA pinout! Screens with GND-VCC-SCL-SDA pinout is NOT compatible‼️
+
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/v3.0.0.png" width="450">
+
+
+## ‼️The PCB designed for BME280 with 4 pins! For the correct orientation of the BME280 and the sensor's connector please use these reference images‼️
+
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/IMG_6629.jpg" width="450">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/IMG_6628.jpg" width="450">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/IMG_6626.jpg" width="450">
+
+## ‼️ Please take attention when buying the sensor because BMP280 looks nearly the same as BME280 but it doesn't feature humidity readings! BME280 has square sensor, BMP has rectangular ‼️
+<a href="http://s.click.aliexpress.com/e/uTY0Z6C">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/bme_vs_bmp.jpg" width="450">
+</a> </br></br>
+
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)
