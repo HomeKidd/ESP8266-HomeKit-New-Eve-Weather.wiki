@@ -62,7 +62,7 @@ At first you need to download three bin files: [rboot.bin](https://github.com/Su
 ![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/HomeKidd/ESP8266-HomeKit-New-Eve-Weather?color=yellow&label=Latest%20Release)<br/>
 [rboot.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/releases/download/v1.0.1/rboot.bin)<br/>
 [blank_config.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/releases/download/v1.0.1/blank_config.bin)<br/>
-[ledstrip.bin](https://github.com/HomeKidd/ESP8266-HomeKit-New-Eve-Weather/releases)<br/>
+[main_firmware.bin](https://github.com/HomeKidd/ESP8266-HomeKit-New-Eve-Weather/releases)<br/>
 <br/>
 <br/>
 
