@@ -3,6 +3,16 @@
 
 ## ❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=354368) using this link! 10pcs for 2$ only** ❗️❗️❗️
 
+
+# Basic schematic
+
+ BME280 uses `GPIO5 - SCL` and `GPIO4 - SDA`. The Screen uses `GPIO14 - SCL` and `GPIO13 - SDA`. The button is connected to `GPIO0 - GND`!
+
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-New-Eve-Weather/raw/main/images/schematic.png" width="450">
+
+
+
+
 ## Tools
 
 Since these projects are involve some **soldering** I highly recommend to buy a soldering iron before starting assemble it! Personally I'm using a [10$ one](https://s.click.aliexpress.com/e/_dYdgx8W) from Aliexpress, but since I have to solder SMD parts for the PCBs I've ordered a Soldering station like in the picture 😄 
@@ -29,7 +39,7 @@ First version of the PCB has connectors for 1.3" _(SSD1306/SH1106)_ OLED screen 
 [2.54mm 90 degree female header](http://s.click.aliexpress.com/e/_s4xNOs)<br/>
 [2.54mm header (optional)](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
 
-## PCBs can be ordered from [PCBWay here](https://www.pcbway.com/project/shareproject/Apple_HomeKit_Weather_Station_Temperature_Sensor_Eve_Degree_Bosch_BME280.html)!
+## PCBs can be ordered from [PCBWay here](https://www.pcbway.com/project/shareproject/Apple_HomeKit_Weather_Station_Temperature_ffSensor_Eve_Degree_Bosch_BME280.html)!
 
 
 
